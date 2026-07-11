@@ -56,7 +56,7 @@ luxe-bazaar/
 cd server
 npm install
 # .env is already configured for local MongoDB:
-# MONGO_URI=mongodb://127.0.0.1:27017/luxe_bazaar
+# MONGO_URI=mongodb://**********/luxe_bazaar
 npm run dev          # starts on http://localhost:5000
 ```
 
