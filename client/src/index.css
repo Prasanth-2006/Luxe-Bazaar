@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #F8F6F2;
+  color: #222222;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #F8F6F2; }
+::-webkit-scrollbar-thumb { background: #C8A96A; border-radius: 10px; }
+
+.glass {
+  background: rgba(255,255,255,0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+.font-display { font-family: 'Playfair Display', serif; }
+
+.text-gradient-gold {
+  background: linear-gradient(120deg, #C8A96A, #8a6d3b, #C8A96A);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-luxe {
+  @apply bg-primary text-cream px-6 py-3 rounded-full font-medium tracking-wide transition-all duration-300 hover:bg-secondary hover:text-primary hover:shadow-luxe inline-block text-center cursor-pointer;
+}
+.btn-luxe-outline {
+  @apply border border-primary text-primary px-6 py-3 rounded-full font-medium tracking-wide transition-all duration-300 hover:bg-primary hover:text-cream inline-block text-center cursor-pointer;
+}
+.card-luxe {
+  @apply bg-white rounded-luxe shadow-luxe transition-all duration-300 hover:-translate-y-1;
+}
