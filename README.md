@@ -49,14 +49,14 @@ luxe-bazaar/
 
 ### 1. Prerequisites
 - Node.js 18+
-- MongoDB running locally (MongoDB Compass / `mongod` on `127.0.0.1:27017`)
+- MongoDB running locally (MongoDB Compass / `mongod` on *****)
 
 ### 2. Backend Setup
 ```bash
 cd server
 npm install
 # .env is already configured for local MongoDB:
-# MONGO_URI=mongodb://**********/luxe_bazaar
+# MONGO_URI=mongodbluxe_bazaar
 npm run dev          # starts on http://localhost:5000
 ```
 
